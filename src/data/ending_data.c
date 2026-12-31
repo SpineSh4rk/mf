@@ -78,7 +78,1141 @@ const u16 sEnding_3_Pal[PAL_ROW * 16] = INCBIN_U16("data/ending/ending_3.pal");
 const u16 sEnding_4_Pal[PAL_ROW * 16] = INCBIN_U16("data/ending/ending_4.pal");
 const u16 sResultsTextPal[PAL_ROW * 4] = INCBIN_U16("data/ending/results_text.pal");
 
-static const u8 sBlob_74a7d8_74b0b0[] = INCBIN_U8("data/Blob_74a7d8_74b0b0.bin");
+static const u16 sOamFrame_74a7d8[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-27, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 0, 0, 0),
+    OAM_ENTRY(-16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 2, 0, 0),
+    OAM_ENTRY(-3, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 4, 0, 0),
+    OAM_ENTRY(5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 5, 0, 0),
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 7, 0, 0),
+};
+
+static const u16 sOamFrame_74a7f8[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-24, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 9, 0, 0),
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 11, 0, 0),
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 13, 0, 0),
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 15, 0, 0),
+};
+
+static const u16 sOamFrame_74a812[OAM_DATA_SIZE(3)] = {
+    3,
+    OAM_ENTRY(-40, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 128, 0, 0),
+    OAM_ENTRY(-8, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 132, 0, 0),
+    OAM_ENTRY(24, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 136, 0, 0),
+};
+
+static const u16 sOamFrame_74a826[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-40, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74a82e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-32, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74a836[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-23, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74a83e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74a846[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74a84e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(11, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74a856[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(18, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74a85e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(26, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74a866[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(36, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74a86e[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-54, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 140, 0, 0),
+    OAM_ENTRY(-22, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 144, 0, 0),
+    OAM_ENTRY(10, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 148, 0, 0),
+    OAM_ENTRY(42, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 152, 0, 0),
+};
+
+static const u16 sOamFrame_74a888[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-54, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 330, 0, 0),
+};
+
+static const u16 sOamFrame_74a890[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-45, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74a898[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-36, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 326, 0, 0),
+};
+
+static const u16 sOamFrame_74a8a0[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-27, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74a8a8[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74a8b0[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74a8b8[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(7, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74a8c0[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74a8c8[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(30, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 266, 0, 0),
+};
+
+static const u16 sOamFrame_74a8d0[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(39, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74a8d8[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(48, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74a8e0[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-76, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 192, 0, 0),
+    OAM_ENTRY(-44, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 196, 0, 0),
+    OAM_ENTRY(-12, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 200, 0, 0),
+    OAM_ENTRY(20, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 204, 0, 0),
+    OAM_ENTRY(52, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 208, 0, 0),
+};
+
+static const u16 sOamFrame_74a900[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-76, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74a908[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-67, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74a910[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-59, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74a918[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-51, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74a920[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-42, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74a928[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-33, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74a930[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-24, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74a938[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-17, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74a940[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74a948[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(1, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 268, 0, 0),
+};
+
+static const u16 sOamFrame_74a950[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(13, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74a958[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(21, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74a960[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(30, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74a968[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(39, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74a970[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(50, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74a978[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(61, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74a980[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(69, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74a988[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-63, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 384, 0, 0),
+    OAM_ENTRY(-31, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 388, 0, 0),
+    OAM_ENTRY(1, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 392, 0, 0),
+    OAM_ENTRY(33, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 396, 0, 0),
+    OAM_ENTRY(65, -15, OAM_DIMS_8x16, OAM_NO_FLIP, 400, 0, 0),
+};
+
+static const u16 sOamFrame_74a9a8[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-27, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 0, 0, 0),
+    OAM_ENTRY(-16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 2, 0, 0),
+    OAM_ENTRY(-3, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 4, 0, 0),
+    OAM_ENTRY(5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 5, 0, 0),
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 7, 0, 0),
+};
+
+static const u16 sOamFrame_74a9c8[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-24, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 9, 0, 0),
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 11, 0, 0),
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 13, 0, 0),
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 15, 0, 0),
+};
+
+static const u16 sOamFrame_74a9e2[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-80, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 128, 0, 0),
+    OAM_ENTRY(-48, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 132, 0, 0),
+    OAM_ENTRY(-16, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 136, 0, 0),
+    OAM_ENTRY(16, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 140, 0, 0),
+    OAM_ENTRY(48, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 144, 0, 0),
+};
+
+static const u16 sOamFrame_74aa02[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-79, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 262, 0, 0),
+};
+
+static const u16 sOamFrame_74aa0a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-70, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 326, 0, 0),
+};
+
+static const u16 sOamFrame_74aa12[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-61, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74aa1a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-52, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aa22[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-43, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aa2a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-29, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 262, 0, 0),
+};
+
+static const u16 sOamFrame_74aa32[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-20, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aa3a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-7, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74aa42[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74aa4a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74aa52[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(25, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74aa5a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(33, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74aa62[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(42, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74aa6a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(50, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74aa72[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(58, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74aa7a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(67, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74aa82[OAM_DATA_SIZE(7)] = {
+    7,
+    OAM_ENTRY(-103, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 192, 0, 0),
+    OAM_ENTRY(-71, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 196, 0, 0),
+    OAM_ENTRY(-39, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 200, 0, 0),
+    OAM_ENTRY(-7, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 204, 0, 0),
+    OAM_ENTRY(25, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 208, 0, 0),
+    OAM_ENTRY(57, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 212, 0, 0),
+    OAM_ENTRY(89, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 216, 0, 0),
+};
+
+static const u16 sOamFrame_74aaae[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-100, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74aab6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-92, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74aabe[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-82, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 326, 0, 0),
+};
+
+static const u16 sOamFrame_74aac6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-73, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 328, 0, 0),
+};
+
+static const u16 sOamFrame_74aace[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-58, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 332, 0, 0),
+};
+
+static const u16 sOamFrame_74aad6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-46, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74aade[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-37, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 258, 0, 0),
+};
+
+static const u16 sOamFrame_74aae6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-29, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 274, 0, 0),
+};
+
+static const u16 sOamFrame_74aaee[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-19, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aaf6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-10, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74aafe[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-1, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74ab06[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74ab0e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(22, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74ab16[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(30, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74ab1e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(38, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74ab26[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(47, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ab2e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(56, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74ab36[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(65, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74ab3e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(74, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ab46[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(83, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74ab4e[OAM_DATA_SIZE(3)] = {
+    3,
+    OAM_ENTRY(-34, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 384, 0, 0),
+    OAM_ENTRY(-2, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 388, 0, 0),
+    OAM_ENTRY(30, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 392, 0, 0),
+};
+
+static const u16 sOamFrame_74ab62[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-27, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 0, 0, 0),
+    OAM_ENTRY(-16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 2, 0, 0),
+    OAM_ENTRY(-3, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 4, 0, 0),
+    OAM_ENTRY(5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 5, 0, 0),
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 7, 0, 0),
+};
+
+static const u16 sOamFrame_74ab82[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-24, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 9, 0, 0),
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 11, 0, 0),
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 13, 0, 0),
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 15, 0, 0),
+};
+
+static const u16 sOamFrame_74ab9c[OAM_DATA_SIZE(6)] = {
+    6,
+    OAM_ENTRY(-84, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 128, 0, 0),
+    OAM_ENTRY(-52, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 132, 0, 0),
+    OAM_ENTRY(-20, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 136, 0, 0),
+    OAM_ENTRY(12, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 140, 0, 0),
+    OAM_ENTRY(44, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 144, 0, 0),
+    OAM_ENTRY(76, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 148, 0, 0),
+};
+
+static const u16 sOamFrame_74abc2[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-84, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74abca[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-75, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74abd2[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-66, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74abda[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-56, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 284, 0, 0),
+};
+
+static const u16 sOamFrame_74abe2[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-47, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74abea[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-34, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74abf2[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-25, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74abfa[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74ac02[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-6, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 284, 0, 0),
+};
+
+static const u16 sOamFrame_74ac0a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74ac12[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(11, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ac1a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(20, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74ac22[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(28, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74ac2a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(38, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74ac32[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(48, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ac3a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(57, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74ac42[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(67, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74ac4a[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(75, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74ac52[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-50, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 192, 0, 0),
+    OAM_ENTRY(-18, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 196, 0, 0),
+    OAM_ENTRY(14, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 200, 0, 0),
+    OAM_ENTRY(46, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 204, 0, 0),
+};
+
+static const u16 sOamFrame_74ac6c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-50, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 284, 0, 0),
+};
+
+static const u16 sOamFrame_74ac74[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-41, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ac7c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-32, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74ac84[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-23, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74ac8c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-14, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ac94[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74ac9c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74aca4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(14, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 326, 0, 0),
+};
+
+static const u16 sOamFrame_74acac[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(23, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74acb4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(32, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74acbc[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(41, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74acc4[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-74, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 205, 0, 0),
+    OAM_ENTRY(-42, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 209, 0, 0),
+    OAM_ENTRY(-10, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 213, 0, 0),
+    OAM_ENTRY(22, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 217, 0, 0),
+    OAM_ENTRY(54, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 150, 0, 0),
+};
+
+static const u16 sOamFrame_74ace4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-74, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74acec[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-65, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74acf4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-56, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74acfc[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-47, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 326, 0, 0),
+};
+
+static const u16 sOamFrame_74ad04[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-38, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74ad0c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-28, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ad14[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-19, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74ad1c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74ad24[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-2, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74ad2c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74ad34[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(18, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74ad3c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(28, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74ad44[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(37, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74ad4c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(46, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74ad54[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(54, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 276, 0, 0),
+};
+
+static const u16 sOamFrame_74ad5c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(60, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74ad64[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(67, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74ad6c[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-76, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 384, 0, 0),
+    OAM_ENTRY(-44, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 388, 0, 0),
+    OAM_ENTRY(-12, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 392, 0, 0),
+    OAM_ENTRY(20, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 396, 0, 0),
+    OAM_ENTRY(52, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 400, 0, 0),
+};
+
+static const u16 sOamFrame_74ad8c[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-27, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 0, 0, 0),
+    OAM_ENTRY(-16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 2, 0, 0),
+    OAM_ENTRY(-3, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 4, 0, 0),
+    OAM_ENTRY(5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 5, 0, 0),
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 7, 0, 0),
+};
+
+static const u16 sOamFrame_74adac[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-24, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 9, 0, 0),
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 11, 0, 0),
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 13, 0, 0),
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 15, 0, 0),
+};
+
+static const u16 sOamFrame_74adc6[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-69, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 128, 0, 0),
+    OAM_ENTRY(-37, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 132, 0, 0),
+    OAM_ENTRY(-5, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 136, 0, 0),
+    OAM_ENTRY(27, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 140, 0, 0),
+    OAM_ENTRY(59, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 144, 0, 0),
+};
+
+static const u16 sOamFrame_74ade6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-68, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74adee[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-61, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74adf6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-53, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74adfe[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-44, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74ae06[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-34, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 284, 0, 0),
+};
+
+static const u16 sOamFrame_74ae0e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-25, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74ae16[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-14, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74ae1e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-6, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74ae26[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(4, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 324, 0, 0),
+};
+
+static const u16 sOamFrame_74ae2e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(14, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74ae36[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(23, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74ae3e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(32, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74ae46[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(39, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74ae4e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(47, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 262, 0, 0),
+};
+
+static const u16 sOamFrame_74ae56[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(56, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74ae5e[OAM_DATA_SIZE(6)] = {
+    6,
+    OAM_ENTRY(-93, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 192, 0, 0),
+    OAM_ENTRY(-61, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 196, 0, 0),
+    OAM_ENTRY(-29, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 200, 0, 0),
+    OAM_ENTRY(3, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 204, 0, 0),
+    OAM_ENTRY(35, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 208, 0, 0),
+    OAM_ENTRY(67, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 212, 0, 0),
+};
+
+static const u16 sOamFrame_74ae84[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-93, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 284, 0, 0),
+};
+
+static const u16 sOamFrame_74ae8c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-84, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74ae94[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-75, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 286, 0, 0),
+};
+
+static const u16 sOamFrame_74ae9c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-66, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 260, 0, 0),
+};
+
+static const u16 sOamFrame_74aea4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-57, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aeac[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-48, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74aeb4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-38, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74aebc[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-30, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 256, 0, 0),
+};
+
+static const u16 sOamFrame_74aec4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-21, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 274, 0, 0),
+};
+
+static const u16 sOamFrame_74aecc[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-12, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aed4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 262, 0, 0),
+};
+
+static const u16 sOamFrame_74aedc[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(11, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74aee4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(25, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74aeec[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(34, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 258, 0, 0),
+};
+
+static const u16 sOamFrame_74aef4[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(42, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 274, 0, 0),
+};
+
+static const u16 sOamFrame_74aefc[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(51, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74af04[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(60, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74af0c[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(69, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 282, 0, 0),
+};
+
+static const u16 sOamFrame_74af14[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(78, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74af1c[OAM_DATA_SIZE(6)] = {
+    6,
+    OAM_ENTRY(-78, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 384, 0, 0),
+    OAM_ENTRY(-46, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 388, 0, 0),
+    OAM_ENTRY(-14, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 392, 0, 0),
+    OAM_ENTRY(18, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 396, 0, 0),
+    OAM_ENTRY(50, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 400, 0, 0),
+    OAM_ENTRY(-22, 0, OAM_DIMS_8x8, OAM_NO_FLIP, 455, 0, 0),
+};
+
+static const u16 sOamFrame_74af42[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-27, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 0, 0, 0),
+    OAM_ENTRY(-16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 2, 0, 0),
+    OAM_ENTRY(-3, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 4, 0, 0),
+    OAM_ENTRY(5, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 5, 0, 0),
+    OAM_ENTRY(16, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 7, 0, 0),
+};
+
+static const u16 sOamFrame_74af62[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-24, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 9, 0, 0),
+    OAM_ENTRY(-13, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 11, 0, 0),
+    OAM_ENTRY(-2, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 13, 0, 0),
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 15, 0, 0),
+};
+
+static const u16 sOamFrame_74af7c[OAM_DATA_SIZE(4)] = {
+    4,
+    OAM_ENTRY(-61, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 128, 0, 0),
+    OAM_ENTRY(-29, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 132, 0, 0),
+    OAM_ENTRY(3, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 136, 0, 0),
+    OAM_ENTRY(35, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 140, 0, 0),
+};
+
+static const u16 sOamFrame_74af96[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-61, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 258, 0, 0),
+};
+
+static const u16 sOamFrame_74af9e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-52, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74afa6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-43, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74afae[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-32, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 336, 0, 0),
+};
+
+static const u16 sOamFrame_74afb6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-22, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74afbe[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-14, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74afc6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-6, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 268, 0, 0),
+};
+
+static const u16 sOamFrame_74afce[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(3, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74afd6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(12, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74afde[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(26, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 334, 0, 0),
+};
+
+static const u16 sOamFrame_74afe6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(35, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74afee[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(43, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74aff6[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(51, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74affe[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-65, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 192, 0, 0),
+    OAM_ENTRY(-33, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 196, 0, 0),
+    OAM_ENTRY(-1, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 200, 0, 0),
+    OAM_ENTRY(31, -16, OAM_DIMS_32x16, OAM_NO_FLIP, 204, 0, 0),
+    OAM_ENTRY(63, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 208, 0, 0),
+};
+
+static const u16 sOamFrame_74b01e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-65, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 268, 0, 0),
+};
+
+static const u16 sOamFrame_74b026[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-56, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74b02e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-47, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 266, 0, 0),
+};
+
+static const u16 sOamFrame_74b036[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-38, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 326, 0, 0),
+};
+
+static const u16 sOamFrame_74b03e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-29, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74b046[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-19, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 262, 0, 0),
+};
+
+static const u16 sOamFrame_74b04e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-10, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74b056[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(-1, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 280, 0, 0),
+};
+
+static const u16 sOamFrame_74b05e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(9, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74b066[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(20, -16, OAM_DIMS_8x16, OAM_NO_FLIP, 272, 0, 0),
+};
+
+static const u16 sOamFrame_74b06e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(28, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 322, 0, 0),
+};
+
+static const u16 sOamFrame_74b076[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(37, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 264, 0, 0),
+};
+
+static const u16 sOamFrame_74b07e[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(46, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 278, 0, 0),
+};
+
+static const u16 sOamFrame_74b086[OAM_DATA_SIZE(1)] = {
+    1,
+    OAM_ENTRY(56, -16, OAM_DIMS_16x16, OAM_NO_FLIP, 320, 0, 0),
+};
+
+static const u16 sOamFrame_74b08e[OAM_DATA_SIZE(5)] = {
+    5,
+    OAM_ENTRY(-80, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 384, 0, 0),
+    OAM_ENTRY(-48, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 388, 0, 0),
+    OAM_ENTRY(-16, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 392, 0, 0),
+    OAM_ENTRY(16, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 396, 0, 0),
+    OAM_ENTRY(48, -15, OAM_DIMS_32x16, OAM_NO_FLIP, 400, 0, 0),
+};
 
 const struct CreditsEntry sCredits[310] = {
     [0] = {
@@ -1323,7 +2457,1478 @@ const struct CreditsEntry sCredits[310] = {
     },
 };
 
-static const u8 sBlob_74dc48_74e620[] = INCBIN_U8("data/Blob_74dc48_74e620.bin");
+const struct EndingFrameData sOam_74dc48[210] = {
+    [0] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a812
+    },
+    [1] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 60,
+        .pFrame = sOamFrame_74a7d8
+    },
+    [2] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a86e
+    },
+    [3] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a8e0
+    },
+    [4] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 124,
+        .unk_6 = 128,
+        .pFrame = sOamFrame_74a7f8
+    },
+    [5] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 158,
+        .pFrame = sOamFrame_74a988
+    },
+    [6] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a826
+    },
+    [7] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a82e
+    },
+    [8] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a836
+    },
+    [9] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a83e
+    },
+    [10] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a846
+    },
+    [11] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a84e
+    },
+    [12] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a856
+    },
+    [13] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a85e
+    },
+    [14] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a866
+    },
+    [15] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a888
+    },
+    [16] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a890
+    },
+    [17] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a898
+    },
+    [18] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8a0
+    },
+    [19] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8a8
+    },
+    [20] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8b0
+    },
+    [21] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8b8
+    },
+    [22] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8c0
+    },
+    [23] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8c8
+    },
+    [24] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8d0
+    },
+    [25] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74a8d8
+    },
+    [26] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a900
+    },
+    [27] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a908
+    },
+    [28] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a910
+    },
+    [29] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a918
+    },
+    [30] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a920
+    },
+    [31] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a928
+    },
+    [32] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a930
+    },
+    [33] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a938
+    },
+    [34] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a940
+    },
+    [35] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a948
+    },
+    [36] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a950
+    },
+    [37] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a958
+    },
+    [38] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a960
+    },
+    [39] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a968
+    },
+    [40] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a970
+    },
+    [41] = {
+        .unk_0 = 1,
+        .unk_1 = 61,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a978
+    },
+    [42] = {
+        .unk_0 = 1,
+        .unk_1 = 65,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74a980
+    },
+    [43] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74af7c
+    },
+    [44] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 60,
+        .pFrame = sOamFrame_74af42
+    },
+    [45] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b08e
+    },
+    [46] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74affe
+    },
+    [47] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 124,
+        .unk_6 = 128,
+        .pFrame = sOamFrame_74af62
+    },
+    [48] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 158,
+        .pFrame = sOamFrame_74b08e
+    },
+    [49] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74af96
+    },
+    [50] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74af9e
+    },
+    [51] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afa6
+    },
+    [52] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afae
+    },
+    [53] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afb6
+    },
+    [54] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afbe
+    },
+    [55] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afc6
+    },
+    [56] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afce
+    },
+    [57] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afd6
+    },
+    [58] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afde
+    },
+    [59] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afe6
+    },
+    [60] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74afee
+    },
+    [61] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aff6
+    },
+    [62] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b01e
+    },
+    [63] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b026
+    },
+    [64] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b02e
+    },
+    [65] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b036
+    },
+    [66] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b03e
+    },
+    [67] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b046
+    },
+    [68] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b04e
+    },
+    [69] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b056
+    },
+    [70] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b05e
+    },
+    [71] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b066
+    },
+    [72] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b06e
+    },
+    [73] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b076
+    },
+    [74] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b07e
+    },
+    [75] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74b086
+    },
+    [76] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74a9e2
+    },
+    [77] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 60,
+        .pFrame = sOamFrame_74a9a8
+    },
+    [78] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab4e
+    },
+    [79] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aa82
+    },
+    [80] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 124,
+        .unk_6 = 128,
+        .pFrame = sOamFrame_74a9c8
+    },
+    [81] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 158,
+        .pFrame = sOamFrame_74ab4e
+    },
+    [82] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa02
+    },
+    [83] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa0a
+    },
+    [84] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa12
+    },
+    [85] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa1a
+    },
+    [86] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa22
+    },
+    [87] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa2a
+    },
+    [88] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa32
+    },
+    [89] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa3a
+    },
+    [90] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa42
+    },
+    [91] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa4a
+    },
+    [92] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa52
+    },
+    [93] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa5a
+    },
+    [94] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa62
+    },
+    [95] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa6a
+    },
+    [96] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa72
+    },
+    [97] = {
+        .unk_0 = 1,
+        .unk_1 = 61,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74aa7a
+    },
+    [98] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aaae
+    },
+    [99] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aab6
+    },
+    [100] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aabe
+    },
+    [101] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aac6
+    },
+    [102] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aace
+    },
+    [103] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aad6
+    },
+    [104] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aade
+    },
+    [105] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aae6
+    },
+    [106] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aaee
+    },
+    [107] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aaf6
+    },
+    [108] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aafe
+    },
+    [109] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab06
+    },
+    [110] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab0e
+    },
+    [111] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab16
+    },
+    [112] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab1e
+    },
+    [113] = {
+        .unk_0 = 1,
+        .unk_1 = 61,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab26
+    },
+    [114] = {
+        .unk_0 = 1,
+        .unk_1 = 65,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab2e
+    },
+    [115] = {
+        .unk_0 = 1,
+        .unk_1 = 69,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab36
+    },
+    [116] = {
+        .unk_0 = 1,
+        .unk_1 = 73,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab3e
+    },
+    [117] = {
+        .unk_0 = 1,
+        .unk_1 = 77,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ab46
+    },
+    [118] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ab9c
+    },
+    [119] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 60,
+        .pFrame = sOamFrame_74ab62
+    },
+    [120] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac52
+    },
+    [121] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74acc4
+    },
+    [122] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 124,
+        .unk_6 = 128,
+        .pFrame = sOamFrame_74ab82
+    },
+    [123] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 158,
+        .pFrame = sOamFrame_74ad6c
+    },
+    [124] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abc2
+    },
+    [125] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abca
+    },
+    [126] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abd2
+    },
+    [127] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abda
+    },
+    [128] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abe2
+    },
+    [129] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abea
+    },
+    [130] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abf2
+    },
+    [131] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74abfa
+    },
+    [132] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac02
+    },
+    [133] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac0a
+    },
+    [134] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac12
+    },
+    [135] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac1a
+    },
+    [136] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac22
+    },
+    [137] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac2a
+    },
+    [138] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac32
+    },
+    [139] = {
+        .unk_0 = 1,
+        .unk_1 = 61,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac3a
+    },
+    [140] = {
+        .unk_0 = 1,
+        .unk_1 = 65,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac42
+    },
+    [141] = {
+        .unk_0 = 1,
+        .unk_1 = 69,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ac4a
+    },
+    [142] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac6c
+    },
+    [143] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac74
+    },
+    [144] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac7c
+    },
+    [145] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac84
+    },
+    [146] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac8c
+    },
+    [147] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac94
+    },
+    [148] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74ac9c
+    },
+    [149] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74aca4
+    },
+    [150] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74acac
+    },
+    [151] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74acb4
+    },
+    [152] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 92,
+        .pFrame = sOamFrame_74acbc
+    },
+    [153] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ace4
+    },
+    [154] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74acec
+    },
+    [155] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74acf4
+    },
+    [156] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74acfc
+    },
+    [157] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad04
+    },
+    [158] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad0c
+    },
+    [159] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad14
+    },
+    [160] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad1c
+    },
+    [161] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad24
+    },
+    [162] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad2c
+    },
+    [163] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad34
+    },
+    [164] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad3c
+    },
+    [165] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad44
+    },
+    [166] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad4c
+    },
+    [167] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad54
+    },
+    [168] = {
+        .unk_0 = 1,
+        .unk_1 = 61,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad5c
+    },
+    [169] = {
+        .unk_0 = 1,
+        .unk_1 = 65,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ad64
+    },
+    [170] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74adc6
+    },
+    [171] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 60,
+        .pFrame = sOamFrame_74ad8c
+    },
+    [172] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74af1c
+    },
+    [173] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ae5e
+    },
+    [174] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 124,
+        .unk_6 = 128,
+        .pFrame = sOamFrame_74adac
+    },
+    [175] = {
+        .unk_0 = 2,
+        .unk_1 = 0,
+        .unk_4 = 120,
+        .unk_6 = 158,
+        .pFrame = sOamFrame_74af1c
+    },
+    [176] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ade6
+    },
+    [177] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74adee
+    },
+    [178] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74adf6
+    },
+    [179] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74adfe
+    },
+    [180] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae06
+    },
+    [181] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae0e
+    },
+    [182] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae16
+    },
+    [183] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae1e
+    },
+    [184] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae26
+    },
+    [185] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae2e
+    },
+    [186] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae36
+    },
+    [187] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae3e
+    },
+    [188] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae46
+    },
+    [189] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae4e
+    },
+    [190] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 40,
+        .pFrame = sOamFrame_74ae56
+    },
+    [191] = {
+        .unk_0 = 1,
+        .unk_1 = 1,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ae84
+    },
+    [192] = {
+        .unk_0 = 1,
+        .unk_1 = 5,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ae8c
+    },
+    [193] = {
+        .unk_0 = 1,
+        .unk_1 = 9,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ae94
+    },
+    [194] = {
+        .unk_0 = 1,
+        .unk_1 = 13,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74ae9c
+    },
+    [195] = {
+        .unk_0 = 1,
+        .unk_1 = 17,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aea4
+    },
+    [196] = {
+        .unk_0 = 1,
+        .unk_1 = 21,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aeac
+    },
+    [197] = {
+        .unk_0 = 1,
+        .unk_1 = 25,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aeb4
+    },
+    [198] = {
+        .unk_0 = 1,
+        .unk_1 = 29,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aebc
+    },
+    [199] = {
+        .unk_0 = 1,
+        .unk_1 = 33,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aec4
+    },
+    [200] = {
+        .unk_0 = 1,
+        .unk_1 = 37,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aecc
+    },
+    [201] = {
+        .unk_0 = 1,
+        .unk_1 = 41,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aed4
+    },
+    [202] = {
+        .unk_0 = 1,
+        .unk_1 = 45,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aedc
+    },
+    [203] = {
+        .unk_0 = 1,
+        .unk_1 = 49,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aee4
+    },
+    [204] = {
+        .unk_0 = 1,
+        .unk_1 = 53,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aeec
+    },
+    [205] = {
+        .unk_0 = 1,
+        .unk_1 = 57,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aef4
+    },
+    [206] = {
+        .unk_0 = 1,
+        .unk_1 = 61,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74aefc
+    },
+    [207] = {
+        .unk_0 = 1,
+        .unk_1 = 65,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74af04
+    },
+    [208] = {
+        .unk_0 = 1,
+        .unk_1 = 69,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74af0c
+    },
+    [209] = {
+        .unk_0 = 1,
+        .unk_1 = 73,
+        .unk_4 = 120,
+        .unk_6 = 108,
+        .pFrame = sOamFrame_74af14
+    }
+};
 
 const u32* const sPreResultsSamusBgGfxPointers1[4] = {
     sPreResultsSamusSuitedGfx3,
@@ -1346,8 +3951,7 @@ const u8* const sPreResultsSamusBgTilemapPointers[4] = {
     sTilemap_75e6fc
 };
 
-static const u8 sBlob_74e650_74eb50[] = INCBIN_U8("data/Blob_74e650_74eb50.bin");
-
+const u32 sEndingDigitsGfx[320] = INCBIN_U32("data/ending/digits.gfx");
 const u32 sPreResultsSpaceBgGfx[4772] = INCBIN_U32("data/ending/space_bg.gfx.lz");
 
 const u8 sTilemap_7535e0[2208] = INCBIN_U8("data/ending/7535e0.tm.lz");
@@ -1407,4 +4011,21 @@ const u32 sResultsScreenItalianTextGfx[1221] = INCBIN_U32("data/ending/results_i
 const u32 sResultsScreenSpanishTextGfx[1197] = INCBIN_U32("data/ending/results_spanish_text.gfx.lz");
 const u32 sResultsScreenGermanTextGfx[1144] = INCBIN_U32("data/ending/results_german_text.gfx.lz");
 
-static const u8 sBlob_79a19c_79a29c[] = INCBIN_U8("data/Blob_79a19c_79a29c.bin");
+static const s8 sArray_79a19c[256] = {
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+};

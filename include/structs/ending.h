@@ -44,4 +44,13 @@ struct EndingData {
     u8 unk_270[64]; // FIXME find actual length
 };
 
+struct EndingFrameData {
+    u8 unk_0;
+    u8 unk_1;
+    u16 padding;
+    u16 unk_4; // X position?
+    u16 unk_6; // Y position?
+    const u16* pFrame;
+};
+
 #endif /* ENDING_STRUCT_H */

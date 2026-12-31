@@ -29161,28 +29161,12 @@
     "size": 2
   },
   {
-    "path": "Blob_74a7d8_74b0b0.bin",
-    "count": "0x8D8",
-    "addr": {
-      "us": "0x74A7D8"
-    },
-    "size": 1
-  },
-  {
-    "path": "Blob_74dc48_74e620.bin",
-    "count": "0x9D8",
-    "addr": {
-      "us": "0x74DC48"
-    },
-    "size": 1
-  },
-  {
-    "path": "Blob_74e650_74eb50.bin",
-    "count": "0x500",
+    "path": "ending/digits.gfx",
+    "count": "0x140",
     "addr": {
       "us": "0x74E650"
     },
-    "size": 1
+    "size": 4
   },
   {
     "path": "ending/space_bg.gfx.lz",
@@ -29583,13 +29567,5 @@
       "us": "0x798FBC"
     },
     "size": 4
-  },
-  {
-    "path": "Blob_79a19c_79a29c.bin",
-    "count": "0x100",
-    "addr": {
-      "us": "0x79A19C"
-    },
-    "size": 1
   }
 ]
